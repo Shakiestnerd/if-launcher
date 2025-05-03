@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Anchorhead",
+    "folder": "anchor",
+    "command": "fizmo-ncursesw",
+    "application": "anchor.z8"
+  },
+  {
+    "name": "Hitchhikers Guide to the Galaxy",
+    "folder": "hitchhikers-guide",
+    "command": "fizmo-ncursesw",
+    "application": "hitchhiker-r60-s861002.z3"
+  },
+  {
+    "name": "Counterfeit Monkey",
+    "folder": "counterfeit-monkey",
+    "command": "glulxe",
+    "application": "CounterfeitMonkey-10.gblorb"
+  },
+  {
+    "name": "Lost Pig",
+    "folder": "lostpig",
+    "command": "fizmo-ncursesw",
+    "application": "LostPig.z8"
+  },
+  {
+    "name": "Savoir Faire",
+    "folder": "savoir-faire",
+    "command": "frotz",
+    "application": "Savoir-Faire.zblorb"
+  },
+  {
+    "name": "Superluminal Vagrant Twin",
+    "folder": "superluminal-vagrant-twin",
+    "command": "glulxe",
+    "application": "Superluminal_Vagrant_Twin.gblorb"
+  },
+  {
+    "name": "The Wizard Sniffer",
+    "folder": "the-wizard-sniffer",
+    "command": "glulxe",
+    "application": "The_Wizard_Sniffer.gblorb"
+  },
+  {
+    "name": "Toby's Nose",
+    "folder": "tobys-nose",
+    "command": "glulxe",
+    "application": "Tobys_Nose.gblorb"
+  },
+  {
+    "name": "Blue Lacuna",
+    "folder": "blue-lacuna",
+    "command": "glulxe",
+    "application": "BlueLacuna.gblorb"
+  },
+  {
+    "name": "Junior Arithmancer",
+    "folder": "junior-arithmancer",
+    "command": "glulxe",
+    "application": "Junior Arithmancer.gblorb"
+  },
+  {
+    "name": "Never Gives Up Her Dead",
+    "folder": "never-gives-up-her-dead",
+    "command": "glulxe",
+    "application": "Never Gives Up Her Dead.gblorb"
+  },
+  {
+    "name": "The Bat",
+    "folder": "the-bat",
+    "command": "glulxe",
+    "application": "THE BAT.gblorb"
+  },
+  {
+    "name": "Violet",
+    "folder": "violet",
+    "command": "frotz",
+    "application": "Violet.zblorb"
+  }
+]
