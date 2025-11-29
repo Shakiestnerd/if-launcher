@@ -51,7 +51,7 @@
     "name": "Blue Lacuna",
     "folder": "blue-lacuna",
     "command": "glulxe",
-    "application": "BlueLacuna.gblorb"
+    "application": "BlueLacuna-r4.gblorb"
   },
   {
     "name": "Junior Arithmancer",
@@ -76,5 +76,29 @@
     "folder": "violet",
     "command": "frotz",
     "application": "Violet.zblorb"
+  },
+  {
+    "name": "Zork 1",
+    "folder": "zork1",
+    "command": "fizmo-ncursesw",
+    "application": "zork1.z3"
+  },
+  {
+    "name": "Zork 2",
+    "folder": "zork2",
+    "command": "fizmo-ncursesw",
+    "application": "zork2.z3"
+  },
+  {
+    "name": "Zork 3",
+    "folder": "zork3",
+    "command": "fizmo-ncursesw",
+    "application": "zork3.z3"
+  },
+  {
+    "name": "cMatrix",
+    "folder": ".",
+    "command": "cmatrix",
+    "application": ""
   }
 ]
