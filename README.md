@@ -10,9 +10,9 @@ The best information source about `if` games is the [IFDB](https://ifdb.org) int
 
 The classic Zork games have been released as open source recently. Compiled versions can be downloaded here:
 
-- [zork1](https://github.com/historicalsource/zork1/tree/master/COMPILED)
-- [zork2](https://github.com/historicalsource/zork2/tree/master/COMPILED)
-- [zork3](https://github.com/historicalsource/zork3/tree/master/COMPILED)
+- [Zork1](https://github.com/historicalsource/zork1/tree/master/COMPILED)
+- [Zork2](https://github.com/historicalsource/zork2/tree/master/COMPILED)
+- [Zork3](https://github.com/historicalsource/zork3/tree/master/COMPILED)
 
 ## Project Details
 
@@ -76,7 +76,7 @@ q    "command": "fizmo-ncursesw",
 The **name** field is the name that will be displayed on the menu.
 The **folder** is the sub-folder name for the game.
 The **command** is the application that will run the game file.
-The **application** is the name of the actual game file.
+The **application** is the name of the actual game data file.
 
 Interactive fiction game files require different interpreter engines to run them. Fortunately, all of these interpreters all available on my Linux distribution's package manager. These include:
 

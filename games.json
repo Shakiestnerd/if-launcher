@@ -15,13 +15,13 @@
     "name": "Counterfeit Monkey",
     "folder": "counterfeit-monkey",
     "command": "glulxe",
-    "application": "CounterfeitMonkey-10.gblorb"
+    "application": "CounterfeitMonkey-11.gblorb"
   },
   {
     "name": "Lost Pig",
     "folder": "lostpig",
     "command": "fizmo-ncursesw",
-    "application": "LostPig.z8"
+    "application": "LostPig.zblorb"
   },
   {
     "name": "Savoir Faire",
@@ -51,7 +51,7 @@
     "name": "Blue Lacuna",
     "folder": "blue-lacuna",
     "command": "glulxe",
-    "application": "BlueLacuna-r4.gblorb"
+    "application": "BlueLacuna.gblorb"
   },
   {
     "name": "Junior Arithmancer",
@@ -75,7 +75,7 @@
     "name": "Violet",
     "folder": "violet",
     "command": "frotz",
-    "application": "Violet.zblorb"
+    "application": "violet.zblorb"
   },
   {
     "name": "Zork 1",
